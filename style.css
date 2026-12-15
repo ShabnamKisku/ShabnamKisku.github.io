@@ -1,14 +1,13 @@
 :root {
-  --bg:#10261F;
-  --card:#18372D;
-  --text:#EEF5F1;
-  --muted:#A3BDB2;
-  --accent:#E9C46A;
-  --accent-soft:rgba(233,196,106,.15);
-  --nav:rgba(16,38,31,.95);
-  --btn-text:#10261F;
+  --bg:#0D1F35;
+  --card:#13294a;
+  --text:#e8eef5;
+  --muted:#9db0c7;
+  --accent:#4fd1c5;
+  --accent-soft:rgba(79,209,197,.12);
+  --nav:rgba(13,31,53,.95);
+  --btn-text:#0D1F35;
 }
-
 * { box-sizing:border-box; }
 html { scroll-behavior:smooth; }
 body { margin:0; background:var(--bg); color:var(--text); font-family:'Inter',sans-serif; line-height:1.6; }
