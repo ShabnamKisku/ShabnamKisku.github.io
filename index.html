@@ -1,152 +1,506 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shabnam Kisku - Data Analytics & Credit Risk</title>
-  <meta name="description" content="MBA graduate (Finance & Marketing) skilled in Excel, Python, SQL and Power BI, with exposure to credit risk modelling.">
-  <meta property="og:title" content="Shabnam Kisku - Data Analytics & Credit Risk">
-  <meta property="og:description" content="Data analytics, credit risk modelling and business intelligence.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shabnam Kisku | Data Analytics, Credit Risk &amp; Business Intelligence</title>
+<meta name="description" content="MBA graduate (Finance & Marketing) with hands-on experience in data analytics, credit risk assessment and business research. Skilled in Excel, Python, SQL and Power BI.">
+<meta property="og:title" content="Shabnam Kisku | Data Analytics, Credit Risk & BI">
+<meta property="og:description" content="Data analytics, credit risk modelling and business intelligence.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,400;1,9..144,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0F2038; --ink:#1B2A3F; --muted:#5B6B7F; --gold:#D68A0C; --teal:#0E9C8B;
+  --cream:#FCF2DC; --bg:#F7F9FB; --line:#E3E8EF; --white:#fff; --arrow:#D9674B;
+  --serif:'Fraunces',Georgia,serif; --sans:'DM Sans',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--white);line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+section{scroll-margin-top:72px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.eyebrow{font-family:var(--mono);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);font-weight:500}
+h2.title{font-family:var(--serif);font-weight:800;font-size:clamp(2.1rem,4.6vw,3.2rem);color:var(--navy);line-height:1.1;margin:14px 0 48px;letter-spacing:-.01em}
+.pad{padding:96px 0}
+.alt{background:var(--bg)}
+
+/* NAV */
+header{position:sticky;top:0;z-index:50;background:rgba(247,249,251,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font-family:var(--serif);font-weight:800;font-size:1.55rem;color:var(--navy);letter-spacing:-.01em}
+.links{display:flex;align-items:center;gap:36px}
+.links a.l{color:var(--muted);font-weight:500;font-size:1.02rem;transition:color .15s}
+.links a.l:hover{color:var(--navy)}
+.btn-res{border:2px solid var(--gold);color:var(--gold);font-weight:600;padding:8px 20px;border-radius:10px;font-size:1rem;transition:background .15s,color .15s}
+.btn-res:hover{background:var(--gold);color:#fff}
+.burger{display:none;background:none;border:0;cursor:pointer;color:var(--navy)}
+
+/* HERO */
+.hero{background:var(--bg);padding:72px 0 96px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px}
+.chip{display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;padding:11px 18px;border-radius:99px;border:1px solid var(--line);background:#fff;color:var(--navy)}
+.chip.open{border-color:var(--teal);background:rgba(14,156,139,.08);color:var(--teal)}
+.chip .dot{width:9px;height:9px;border-radius:50%;background:var(--teal)}
+.chip svg{width:14px;height:14px}
+h1.name{font-family:var(--serif);font-weight:800;font-size:clamp(3rem,8.4vw,6.6rem);line-height:1;letter-spacing:-.01em;color:var(--navy);text-transform:uppercase}
+h1.name span{color:var(--gold)}
+.sub{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--muted);font-size:clamp(1.15rem,2.1vw,1.6rem);margin:26px 0 30px;line-height:1.5}
+.sub i{font-style:normal;margin:0 8px}
+.lead{max-width:560px;font-size:1.12rem;line-height:1.9;color:var(--ink)}
+.lead+.lead{margin-top:22px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 28px;border-radius:12px;font-weight:600;font-size:1rem;transition:transform .15s,background .15s}
+.btn.dark{background:var(--navy);color:#fff}
+.btn.dark:hover{background:#1b3354}
+.btn.out{border:1.5px solid var(--line);background:#fff;color:var(--navy)}
+.btn.out:hover{border-color:var(--navy)}
+.btn svg{width:18px;height:18px}
+
+/* career card */
+.arc{background:#fff;border:1px solid var(--line);border-radius:26px;padding:36px 38px;box-shadow:0 24px 60px -30px rgba(15,32,56,.25)}
+.arc-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.arc-top .eyebrow{color:var(--navy);opacity:.7}
+.arc-top em{font-family:var(--serif);font-weight:600;font-size:1.12rem;color:var(--navy)}
+.steps{display:flex;align-items:flex-start;justify-content:space-between;gap:6px;margin:34px 0 28px}
+.step{flex:1;text-align:center;min-width:0}
+.ico{width:60px;height:60px;border-radius:16px;background:#F3F5F8;border:1px solid var(--line);display:grid;place-items:center;margin:0 auto 14px;color:var(--navy)}
+.ico svg{width:26px;height:26px}
+.step.now .ico{background:var(--gold);border-color:var(--gold);color:#fff;box-shadow:0 0 0 6px rgba(214,138,12,.18)}
+.step b{display:block;font-size:.95rem;line-height:1.3;color:var(--navy);font-weight:600}
+.step small{display:block;font-family:var(--mono);font-size:.7rem;color:var(--muted);margin-top:6px;line-height:1.5}
+.step .now-pill{display:inline-block;margin-top:10px;font-size:.72rem;font-weight:600;color:var(--gold);background:var(--cream);padding:3px 12px;border-radius:99px}
+.arrow{color:#C5CCD6;margin-top:20px;font-size:1.1rem}
+.quote{background:var(--cream);border-left:4px solid var(--gold);border-radius:12px;padding:22px 26px;font-family:var(--serif);font-style:italic;color:var(--navy);line-height:1.7;text-align:center;font-size:1.02rem}
+.arc hr{border:0;border-top:1px solid var(--line);margin:0 0 26px}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:72px;align-items:start}
+.about p{margin-bottom:22px;font-size:1.1rem;line-height:1.95}
+.about .quote{text-align:left;font-style:italic;font-family:var(--sans);font-size:1.05rem;margin:30px 0 0}
+.photo{border-radius:24px;overflow:hidden;box-shadow:0 28px 60px -28px rgba(15,32,56,.35);background:#EDEFF3;aspect-ratio:4/5}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+
+/* PROJECTS */
+.filters{display:flex;flex-wrap:wrap;gap:12px;margin:-8px 0 40px}
+.fbtn{font:500 1.02rem var(--sans);padding:12px 26px;border-radius:99px;border:1.5px solid var(--line);background:#fff;color:var(--muted);cursor:pointer;transition:all .15s}
+.fbtn:hover{border-color:var(--navy);color:var(--navy)}
+.fbtn.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.pcard{background:var(--bg);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s,box-shadow .2s}
+.pcard:hover{border-color:var(--gold);box-shadow:0 18px 40px -26px rgba(15,32,56,.35)}
+.panel{height:230px;position:relative;background:var(--navy)}
+.panel.light{background:#EAF0F6}
+.panel svg{width:100%;height:100%;display:block}
+.panel .ill{position:absolute;right:12px;bottom:8px;font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;color:#8FA2BA;text-transform:uppercase}
+.panel.light .ill{color:#7B8DA3}
+.pbody{padding:28px 30px 30px;display:flex;flex-direction:column;flex:1}
+.pmeta{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px}
+.pmeta .eyebrow{font-size:.72rem;letter-spacing:.12em}
+.feat{font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;color:var(--gold);background:var(--cream);padding:5px 14px;border-radius:99px}
+.pcard h3{font-family:var(--serif);font-weight:700;font-size:1.5rem;line-height:1.3;color:var(--navy);margin-bottom:14px}
+.pcard p{color:var(--muted);font-size:1rem;line-height:1.75}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tags span{font-family:var(--mono);font-size:.72rem;color:var(--navy);background:#fff;border:1px solid var(--line);padding:4px 12px;border-radius:99px}
+.hide{display:none}
+
+/* TIMELINE */
+.tl{position:relative;padding-left:76px}
+.tl::before{content:"";position:absolute;left:25px;top:20px;bottom:10px;width:3px;background:var(--gold);border-radius:3px}
+.tl-item{position:relative;margin-bottom:34px}
+.tl-item::before{content:"";position:absolute;left:-63px;top:26px;width:22px;height:22px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 7px rgba(214,138,12,.18)}
+.tl-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:36px 44px;box-shadow:0 18px 44px -34px rgba(15,32,56,.3)}
+.tl-card .org{font-family:var(--mono);font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);font-weight:500}
+.tl-head{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin:8px 0 18px}
+.tl-head h3{font-family:var(--serif);font-weight:700;font-size:1.65rem;color:var(--navy);line-height:1.25}
+.date{font-family:var(--mono);font-size:.82rem;color:var(--gold);background:var(--cream);padding:8px 20px;border-radius:99px;white-space:nowrap}
+.tl-card li{position:relative;padding-left:30px;margin-bottom:12px;line-height:1.75}
+.tl-card li::before{content:"\2192";position:absolute;left:0;color:var(--arrow)}
+.tl-card p.note{color:var(--muted);line-height:1.75}
+.sub-title{font-family:var(--serif);font-weight:700;font-size:1.5rem;color:var(--navy);margin:64px 0 28px}
+
+/* SKILLS */
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.scard{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:36px 40px 30px}
+.scard h4{font-family:var(--mono);font-weight:500;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.scard li{position:relative;padding-left:26px;margin-bottom:14px;color:var(--navy);font-size:1.05rem;line-height:1.5}
+.scard li::before{content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;border-radius:50%;background:var(--teal)}
+.scard.g li::before{background:var(--gold)}
+.cert{margin-top:30px;display:flex;align-items:center;gap:16px;background:var(--cream);border-left:4px solid var(--gold);border-radius:12px;padding:20px 26px}
+.cert b{font-family:var(--serif);color:var(--navy);font-size:1.1rem}
+.cert span{color:var(--muted)}
+
+/* FOOTER */
+footer{background:var(--navy);color:#D5DEEA;padding:80px 0 34px}
+.f-top{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap}
+.f-name{font-family:var(--serif);font-weight:800;font-size:2.6rem;color:#fff}
+.f-tag{color:#8FA2BA;margin:14px 0 30px;font-size:1.05rem}
+.f-contact li{display:flex;align-items:center;gap:16px;margin-bottom:16px;font-size:1.08rem}
+.f-contact svg{width:20px;height:20px;color:#8FA2BA;flex:none}
+.f-contact a:hover{color:#fff}
+.f-right{display:flex;flex-direction:column;align-items:flex-end;gap:28px}
+.soc{display:flex;gap:14px}
+.soc a{width:64px;height:64px;border:1px solid #2A4163;border-radius:16px;display:grid;place-items:center;color:#fff;transition:background .15s}
+.soc a:hover{background:#1b3354}
+.soc svg{width:26px;height:26px}
+.f-res{display:inline-flex;align-items:center;gap:12px;color:#fff;font-weight:600;font-size:1.05rem}
+.f-res svg{width:22px;height:22px}
+.f-bot{margin-top:54px;padding-top:28px;border-top:1px solid #1E3453;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:#6F83A0;font-size:.95rem}
+
+/* RESPONSIVE */
+@media(max-width:1020px){
+  .hero-grid,.about-grid{grid-template-columns:1fr}
+  .about-grid{gap:44px}
+  .photo{max-width:380px}
+  .pgrid,.sgrid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:820px){
+  .burger{display:block}
+  .links{position:absolute;top:72px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:0;padding:8px 28px 22px;display:none}
+  .links.open{display:flex}
+  .links a.l{padding:12px 0;width:100%}
+  .links .btn-res{margin-top:10px}
+}
+@media(max-width:700px){
+  .pad{padding:68px 0}
+  .pgrid,.sgrid{grid-template-columns:1fr}
+  .tl{padding-left:44px}
+  .tl::before{left:11px}
+  .tl-item::before{left:-43px;width:18px;height:18px}
+  .tl-card{padding:26px 24px}
+  .arc{padding:28px 22px}
+  .steps{flex-wrap:wrap;justify-content:center;gap:18px}
+  .arrow{display:none}
+  .step{flex:0 0 42%}
+  .f-right{align-items:flex-start}
+  .cert{flex-direction:column;align-items:flex-start;gap:6px}
+}
+</style>
 </head>
 <body>
 
-<nav>
-  <a class="logo" href="#">Shabnam Kisku</a>
-  <div class="links">
-    <a href="#about">About</a>
-    <a href="#experience">Experience</a>
-    <a href="#projects">Projects</a>
-    <a href="#skills">Skills</a>
-    <a href="assets/Shabnam_Kisku_CV.pdf" target="_blank">Resume</a>
-  </div>
-</nav>
-
-<header class="hero">
-  <p class="loc">New Delhi, India · Open to Analytics & Risk Roles</p>
-  <h1>SHABNAM KISKU</h1>
-  <p class="tagline">Data Analytics · Credit Risk Modelling · Business Intelligence</p>
-  <p class="intro">MBA graduate (Finance & Marketing) turning data into clear, actionable insights using Excel, Python, SQL and Power BI.</p>
-  <div class="btns">
-    <a class="btn" href="#projects">Explore My Work</a>
-    <a class="btn ghost" href="www.linkedin.com/in/shabnam-kisku" target="_blank">LinkedIn</a>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">Shabnam Kisku</a>
+    <button class="burger" id="burger" aria-label="Open menu">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <nav class="links" id="links" aria-label="Main">
+      <a class="l" href="#about">About</a>
+      <a class="l" href="#experience">Experience</a>
+      <a class="l" href="#projects">Projects</a>
+      <a class="l" href="#skills">Skills</a>
+      <a class="l" href="#contact">Contact</a>
+      <a class="btn-res" href="assets/Shabnam_Kisku_CV.pdf" target="_blank" rel="noopener">Resume</a>
+    </nav>
   </div>
 </header>
 
-<section class="arc">
-  <h2>Career Arc</h2>
-  <div class="arc-row">
-    <div class="arc-box">Biotechnology<small>B.Tech</small></div><span>→</span>
-    <div class="arc-box">Entrepreneurship<small>GiftForMiles</small></div><span>→</span>
-    <div class="arc-box">Customer & Client Ops<small>Concentrix · Nirmal Bang</small></div><span>→</span>
-    <div class="arc-box now">Data & Risk Analytics<small>MBA, Univ. of Delhi</small></div>
-  </div>
-</section>
+<main id="top">
 
-<section id="about">
-  <h2>About</h2>
-  <div class="about-grid">
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
     <div>
-      <p>I hold an MBA in Business Economics (Finance & Marketing) from the University of Delhi, with a B.Tech in Biotechnology. My work combines analytics, credit risk concepts and business research.</p>
-      <p>I have worked in customer operations, market research and client prospecting, and ran my own business, GiftForMiles, for three years. That mix means I understand both the numbers and the people behind them.</p>
-      <a class="btn" href="assets/Shabnam_Kisku_CV.pdf" target="_blank">View Resume</a>
+      <div class="chips">
+        <span class="chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a8 8 0 0 0-8 8c0 6 8 12 8 12s8-6 8-12a8 8 0 0 0-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>New Delhi, India</span>
+        <span class="chip open"><span class="dot"></span>Open to analytics, credit risk &amp; BI roles</span>
+      </div>
+      <h1 class="name">Shabnam <span>Kisku</span></h1>
+      <p class="sub">Data Analytics<i>&middot;</i>Credit Risk Modelling<i>&middot;</i>Business Intelligence</p>
+      <p class="lead">MBA graduate in Finance and Marketing, working at the intersection of data analytics, credit risk assessment and business research. I use Excel, Python, SQL and Power BI to turn raw data into clear, actionable insights.</p>
+      <p class="lead">I enjoy building models and dashboards that help teams understand risk, customers and performance, and make better decisions.</p>
+      <div class="cta">
+        <a class="btn dark" href="#projects">View my work</a>
+        <a class="btn out" href="#contact">Get in touch</a>
+      </div>
     </div>
-    <img src="profile.jpg" alt="Shabnam Kisku">
+
+    <aside class="arc" aria-label="Career arc">
+      <div class="arc-top"><span class="eyebrow">Career arc</span><em>Four chapters, one direction.</em></div>
+      <div class="steps">
+        <div class="step">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.5L4.5 19a2 2 0 0 0 1.7 3h11.6a2 2 0 0 0 1.7-3L14 9.5V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/></svg></div>
+          <b>Biotechnology</b><small>B.Tech &middot; Amity</small>
+        </div>
+        <span class="arrow">&rarr;</span>
+        <div class="step">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg></div>
+          <b>Entrepreneurship</b><small>GiftForMiles</small>
+        </div>
+        <span class="arrow">&rarr;</span>
+        <div class="step">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><path d="M21 15a2 2 0 0 1-2 2h-1v-5h1a2 2 0 0 1 2 2z"/><path d="M3 15a2 2 0 0 0 2 2h1v-5H5a2 2 0 0 0-2 2z"/></svg></div>
+          <b>Client Operations</b><small>Concentrix &middot; Nirmal Bang</small>
+        </div>
+        <span class="arrow">&rarr;</span>
+        <div class="step now">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 16v-5"/><path d="M12 16V7"/><path d="M17 16v-3"/></svg></div>
+          <b>Data &amp; Risk Analytics</b><small>MBA &middot; Univ. of Delhi</small>
+          <span class="now-pill">Now &rarr;</span>
+        </div>
+      </div>
+      <hr>
+      <p class="quote">Good analysis starts with understanding people and processes, not only numbers. Data matters most when it helps someone make a better decision.</p>
+    </aside>
   </div>
 </section>
 
-<section id="experience">
-  <h2>Experience</h2>
-
-  <div class="card">
-    <div class="row"><h3>Nirmal Bang Securities Pvt. Ltd.</h3><span class="date">Jun 2025 – Aug 2025</span></div>
-    <p class="role">Associate Management Trainee</p>
-    <ul>
-      <li>Conducted market competitor research across 5 competitors to identify strategies and performance metrics.</li>
-      <li>Generated 100+ qualifying prospective clients through outbound outreach, client calls and in-person interactions.</li>
-      <li>Managed prospect and client information to support lead tracking and relationship management.</li>
-      <li>Gained exposure to retail broking operations, Demat account onboarding and documentation processes.</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <div class="row"><h3>Concentrix</h3><span class="date">Feb 2024 – Aug 2024</span></div>
-    <p class="role">Representative, Operations</p>
-    <ul>
-      <li>Managed 170+ daily customer interactions while maintaining accuracy, productivity and service quality.</li>
-      <li>Ensured 100% data accuracy and compliance in customer records.</li>
-      <li>Created and assigned customer cases through ResolveJiffy for timely resolution.</li>
-      <li>Maintained a 97% customer satisfaction rate.</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <div class="row"><h3>GiftForMiles</h3><span class="date">Feb 2021 – Jan 2024</span></div>
-    <p class="role">Founder</p>
-    <ul>
-      <li>Managed 150+ customised orders, handling requirements, pricing and fulfilment end-to-end.</li>
-      <li>Achieved a 40% repeat customer rate through personalised service and relationship building.</li>
-    </ul>
-  </div>
-</section>
-
-<section id="projects">
-  <h2>Projects</h2>
-  <div class="filters">
-    <button class="filter-btn active" data-filter="all">All</button>
-    <button class="filter-btn" data-filter="risk">Credit Risk</button>
-    <button class="filter-btn" data-filter="python">Python & SQL</button>
-    <button class="filter-btn" data-filter="dashboard">Dashboards</button>
-  </div>
-
-  <div class="grid">
-    <div class="card project" data-category="risk">
-      <h3>Credit Risk Analytics: Scorecard & ECL Estimation</h3>
-      <p>Built credit scorecards using Logistic Regression, ran roll-rate and vintage analysis, and applied PD and LGD modelling to estimate Expected Credit Loss (ECL).</p>
-      <div class="tags"><span>Excel</span><span>Logistic Regression</span><span>PD/LGD</span><span>ECL</span></div>
-      <a href="YOUR-PROJECT-LINK" target="_blank">View Project →</a>
-    </div>
-
-    <div class="card project" data-category="python">
-      <h3>Customer Churn Analysis</h3>
-      <p>Analysed churn across states, subscription types and plans, and examined monthly charges and support indicators to find retention patterns.</p>
-      <div class="tags"><span>Python</span><span>SQL</span><span>EDA</span></div>
-      <a href="YOUR-GITHUB-LINK" target="_blank">View Project →</a>
-    </div>
-
-    <div class="card project" data-category="dashboard">
-      <h3>Sales Performance Dashboard</h3>
-      <p>Integrated transactional datasets with Power Query, built a relational data model and DAX-driven interactive dashboards to track sales KPIs.</p>
-      <div class="tags"><span>Power Query</span><span>DAX</span><span>Power BI</span></div>
-      <a href="YOUR-DASHBOARD-LINK" target="_blank">View Project →</a>
+<!-- ABOUT -->
+<section id="about" class="pad about">
+  <div class="wrap">
+    <span class="eyebrow">About</span>
+    <h2 class="title">Who I Am</h2>
+    <div class="about-grid">
+      <div>
+        <p>I hold an MBA in Business Economics (Finance &amp; Marketing) from the University of Delhi, built on an earlier B.Tech in Biotechnology. That mix of scientific training and business study shapes how I approach problems: carefully, with evidence, and with the end user in mind.</p>
+        <p>My analytics work covers credit risk modelling, customer churn analysis and KPI dashboards. I have built credit scorecards with logistic regression, estimated Expected Credit Loss using PD and LGD, and designed interactive dashboards with Power Query and DAX.</p>
+        <p>Before moving into analytics, I handled customer operations at Concentrix, researched competitors and generated client leads at Nirmal Bang Securities, and ran my own business, GiftForMiles, for almost three years. These roles taught me how customers behave and how businesses actually run.</p>
+        <div class="quote">I enjoy turning messy data into structured insights, using statistics, financial reasoning and clear visuals to support better decisions.</div>
+      </div>
+      <div class="photo"><img src="profile.jpg" alt="Portrait of Shabnam Kisku"></div>
     </div>
   </div>
 </section>
 
-<section id="skills">
-  <h2>Skills</h2>
-  <div class="skills-grid">
-    <div class="card"><h3>Tools</h3>
-      <div class="tags"><span>Python (Pandas, NumPy, Matplotlib, Seaborn)</span><span>SQL</span><span>Excel</span><span>Power BI</span><span>Power Query</span><span>SPSS</span></div>
+<!-- EXPERIENCE -->
+<section id="experience" class="pad alt">
+  <div class="wrap">
+    <span class="eyebrow">Experience</span>
+    <h2 class="title">Where I've Worked</h2>
+    <div class="tl">
+
+      <div class="tl-item"><div class="tl-card">
+        <div class="org">Nirmal Bang Securities Pvt. Ltd.</div>
+        <div class="tl-head"><h3>Associate Management Trainee</h3><span class="date">Jun 2025 &ndash; Aug 2025</span></div>
+        <ul>
+          <li>Conducted market competitor research across 5 competitors to identify strategies and performance metrics.</li>
+          <li>Generated 100+ qualifying prospective clients through outbound outreach, client calls and in-person interactions.</li>
+          <li>Managed and organised prospect and client information to support lead tracking and relationship management.</li>
+          <li>Gained exposure to retail broking operations, Demat account onboarding and documentation processes.</li>
+        </ul>
+      </div></div>
+
+      <div class="tl-item"><div class="tl-card">
+        <div class="org">Concentrix</div>
+        <div class="tl-head"><h3>Representative, Operations</h3><span class="date">Feb 2024 &ndash; Aug 2024</span></div>
+        <ul>
+          <li>Managed 170+ daily customer interactions while maintaining accuracy, productivity and service quality.</li>
+          <li>Ensured 100% data accuracy and compliance while maintaining and updating customer data records.</li>
+          <li>Created and assigned customer cases through ResolveJiffy to support issue tracking and timely resolution.</li>
+          <li>Resolved customer queries while maintaining a 97% customer satisfaction rate.</li>
+        </ul>
+      </div></div>
+
+      <div class="tl-item"><div class="tl-card">
+        <div class="org">GiftForMiles</div>
+        <div class="tl-head"><h3>Founder</h3><span class="date">Feb 2021 &ndash; Jan 2024</span></div>
+        <ul>
+          <li>Managed 150+ customised orders, handling customer requirements, pricing and fulfilment end-to-end.</li>
+          <li>Achieved a 40% repeat customer rate through personalised service and relationship building.</li>
+        </ul>
+      </div></div>
+
     </div>
-    <div class="card"><h3>Analytical Methods</h3>
-      <div class="tags"><span>Data Cleaning & Validation</span><span>EDA</span><span>Correlation Analysis</span><span>Regression Analysis</span><span>Data Visualisation</span><span>KPI Reporting</span></div>
-    </div>
-    <div class="card"><h3>Certification</h3>
-      <p>Excel & SQL: 21-hour hands-on workshop, Havish M. Consulting</p>
+
+    <h3 class="sub-title">Education</h3>
+    <div class="tl">
+      <div class="tl-item"><div class="tl-card">
+        <div class="org">Department of Business Economics, University of Delhi</div>
+        <div class="tl-head"><h3>MBA (Business Economics), Finance &amp; Marketing</h3><span class="date">2024 &ndash; 2026</span></div>
+      </div></div>
+      <div class="tl-item"><div class="tl-card">
+        <div class="org">Amity University Jharkhand, Ranchi</div>
+        <div class="tl-head"><h3>B.Tech in Biotechnology</h3><span class="date">2016 &ndash; 2020</span></div>
+      </div></div>
     </div>
   </div>
 </section>
 
-<footer>
-  <h3>Shabnam Kisku</h3>
-  <p>shabnamkisku.edu@gmail.com · +91 6206000021 · New Delhi, India</p>
-  <p><a href="www.linkedin.com/in/shabnam-kisku" target="_blank">LinkedIn</a> · <a href="assets/Shabnam_Kisku_CV.pdf" target="_blank">Resume</a></p>
-  <small>© 2026 Shabnam Kisku</small>
+<!-- PROJECTS -->
+<section id="projects" class="pad">
+  <div class="wrap">
+    <span class="eyebrow">Projects</span>
+    <h2 class="title">Selected Work</h2>
+
+    <div class="filters" role="tablist" aria-label="Filter projects">
+      <button class="fbtn on" data-f="all">All Projects</button>
+      <button class="fbtn" data-f="risk">Credit Risk</button>
+      <button class="fbtn" data-f="analytics">Analytics &amp; Python</button>
+      <button class="fbtn" data-f="dash">Dashboards</button>
+    </div>
+
+    <div class="pgrid">
+
+      <article class="pcard" data-c="risk">
+        <div class="panel">
+          <svg viewBox="0 0 400 230" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g stroke="#1F3556" stroke-width="1"><path d="M40 40H380M40 90H380M40 140H380M40 190H380"/></g>
+            <g fill="#D68A0C">
+              <rect x="62" y="48" width="30" height="142" opacity=".95"/>
+              <rect x="108" y="72" width="30" height="118" opacity=".92"/>
+              <rect x="154" y="98" width="30" height="92" opacity=".88"/>
+              <rect x="200" y="122" width="30" height="68" opacity=".84"/>
+              <rect x="246" y="146" width="30" height="44" opacity=".8"/>
+              <rect x="292" y="162" width="30" height="28" opacity=".76"/>
+              <rect x="338" y="172" width="30" height="18" opacity=".72"/>
+            </g>
+            <polyline points="77,150 123,126 169,100 215,76 261,58 307,48 353,42" fill="none" stroke="#14B8A6" stroke-width="3" stroke-linejoin="round"/>
+            <g fill="#14B8A6"><circle cx="77" cy="150" r="4.5"/><circle cx="123" cy="126" r="4.5"/><circle cx="169" cy="100" r="4.5"/><circle cx="215" cy="76" r="4.5"/><circle cx="261" cy="58" r="4.5"/><circle cx="307" cy="48" r="4.5"/><circle cx="353" cy="42" r="4.5"/></g>
+            <text x="40" y="214" fill="#8FA2BA" font-size="11" font-family="monospace">Score band (low to high)</text>
+            <text x="262" y="24" fill="#8FA2BA" font-size="11" font-family="monospace">Default rate</text>
+            <rect x="248" y="15" width="10" height="10" fill="#D68A0C"/>
+          </svg>
+          <span class="ill">Illustrative</span>
+        </div>
+        <div class="pbody">
+          <div class="pmeta"><span class="eyebrow">Credit Risk &middot; Modelling</span><span class="feat">Featured</span></div>
+          <h3>Credit Risk Analytics: Scorecard Development &amp; ECL Estimation</h3>
+          <p>Developed credit scorecards using logistic regression and ran roll-rate and vintage analysis to assess risk. Applied PD and LGD modelling to estimate Expected Credit Loss (ECL) and evaluate credit risk exposure.</p>
+          <div class="tags"><span>Excel</span><span>Logistic Regression</span><span>PD / LGD</span><span>ECL</span></div>
+        </div>
+      </article>
+
+      <article class="pcard" data-c="analytics">
+        <div class="panel">
+          <svg viewBox="0 0 400 230" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g font-family="monospace" font-size="11" fill="#8FA2BA">
+              <text x="30" y="52">Basic</text><text x="30" y="92">Standard</text><text x="30" y="132">Premium</text><text x="30" y="172">Annual</text>
+            </g>
+            <g>
+              <rect x="100" y="38" width="250" height="20" rx="4" fill="#1F3556"/><rect x="100" y="38" width="210" height="20" rx="4" fill="#14B8A6"/>
+              <rect x="100" y="78" width="250" height="20" rx="4" fill="#1F3556"/><rect x="100" y="78" width="165" height="20" rx="4" fill="#14B8A6"/>
+              <rect x="100" y="118" width="250" height="20" rx="4" fill="#1F3556"/><rect x="100" y="118" width="120" height="20" rx="4" fill="#14B8A6"/>
+              <rect x="100" y="158" width="250" height="20" rx="4" fill="#1F3556"/><rect x="100" y="158" width="70" height="20" rx="4" fill="#D68A0C"/>
+            </g>
+            <text x="100" y="208" fill="#8FA2BA" font-size="11" font-family="monospace">Churn by plan type</text>
+          </svg>
+          <span class="ill">Illustrative</span>
+        </div>
+        <div class="pbody">
+          <div class="pmeta"><span class="eyebrow">Analytics &middot; Retention</span></div>
+          <h3>Customer Churn Analysis: State-wise &amp; Subscription-based</h3>
+          <p>Analysed customer churn across states, subscriptions and plans to identify variations in retention. Examined monthly charges and support indicators to uncover churn patterns and retention insights.</p>
+          <div class="tags"><span>Python</span><span>SQL</span><span>EDA</span></div>
+        </div>
+      </article>
+
+      <article class="pcard" data-c="dash">
+        <div class="panel light">
+          <svg viewBox="0 0 400 230" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g>
+              <rect x="30" y="26" width="100" height="52" rx="10" fill="#fff"/><rect x="150" y="26" width="100" height="52" rx="10" fill="#fff"/><rect x="270" y="26" width="100" height="52" rx="10" fill="#fff"/>
+              <rect x="44" y="40" width="40" height="6" rx="3" fill="#C5D1DF"/><rect x="164" y="40" width="40" height="6" rx="3" fill="#C5D1DF"/><rect x="284" y="40" width="40" height="6" rx="3" fill="#C5D1DF"/>
+              <rect x="44" y="55" width="62" height="12" rx="4" fill="#0F2038"/><rect x="164" y="55" width="52" height="12" rx="4" fill="#0F2038"/><rect x="284" y="55" width="58" height="12" rx="4" fill="#D68A0C"/>
+            </g>
+            <rect x="30" y="94" width="340" height="110" rx="10" fill="#fff"/>
+            <polyline points="50,184 100,168 150,174 200,146 250,152 300,122 350,108" fill="none" stroke="#0F2038" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+            <circle cx="350" cy="108" r="6" fill="#D68A0C"/>
+            <g stroke="#E3E8EF"><path d="M50 120H350M50 150H350"/></g>
+          </svg>
+          <span class="ill">Illustrative</span>
+        </div>
+        <div class="pbody">
+          <div class="pmeta"><span class="eyebrow">Dashboard &middot; KPI Reporting</span></div>
+          <h3>Sales Performance Dashboard: Revenue Trends &amp; Business KPIs</h3>
+          <p>Integrated and transformed transactional datasets with Power Query, built a relational data model and created DAX-driven interactive dashboards to track sales KPIs and performance.</p>
+          <div class="tags"><span>Excel</span><span>Power Query</span><span>DAX</span></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="pad alt">
+  <div class="wrap">
+    <span class="eyebrow">Skills</span>
+    <h2 class="title">What I Work With</h2>
+    <div class="sgrid">
+      <div class="scard g">
+        <h4>Domain Expertise</h4>
+        <ul>
+          <li>Credit Risk Modelling</li>
+          <li>Business Analytics</li>
+          <li>Customer Retention &amp; Churn</li>
+          <li>Sales &amp; KPI Reporting</li>
+          <li>Market &amp; Competitor Research</li>
+        </ul>
+      </div>
+      <div class="scard">
+        <h4>Analytical Methods</h4>
+        <ul>
+          <li>Data Cleaning &amp; Validation</li>
+          <li>Exploratory Data Analysis (EDA)</li>
+          <li>Correlation &amp; Regression Analysis</li>
+          <li>Logistic Regression Scorecards</li>
+          <li>Data Visualisation &amp; KPI Reporting</li>
+        </ul>
+      </div>
+      <div class="scard">
+        <h4>Tools</h4>
+        <ul>
+          <li>Python (Pandas, NumPy, Matplotlib, Seaborn)</li>
+          <li>SQL &amp; Excel</li>
+          <li>Power BI &amp; Power Query</li>
+          <li>SPSS</li>
+        </ul>
+      </div>
+    </div>
+    <div class="cert"><b>Certification</b><span>Excel and SQL: hands-on 21-hour workshop by Havish M. Consulting</span></div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER / CONTACT -->
+<footer id="contact">
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <div class="f-name">Shabnam Kisku</div>
+        <p class="f-tag">Data Analytics &middot; Credit Risk Modelling &middot; Business Intelligence</p>
+        <ul class="f-contact">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:shabnamkisku.edu@gmail.com">shabnamkisku.edu@gmail.com</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+916206000021">+91 6206000021</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>New Delhi, India</li>
+        </ul>
+      </div>
+      <div class="f-right">
+        <div class="soc">
+          <a href="https://linkedin.com/in/shabnam-kisku" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+          <a href="mailto:shabnamkisku.edu@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+        </div>
+        <a class="f-res" href="assets/Shabnam_Kisku_CV.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg>View Resume</a>
+      </div>
+    </div>
+    <div class="f-bot">
+      <span>&copy; <span id="yr">2026</span> Shabnam Kisku</span>
+      <span>New Delhi, India &middot; Open to analytics &amp; risk opportunities</span>
+    </div>
+  </div>
 </footer>
 
-<script src="script.js"></script>
+<script>
+// mobile menu
+var links=document.getElementById('links');
+document.getElementById('burger').addEventListener('click',function(){links.classList.toggle('open');});
+links.addEventListener('click',function(e){if(e.target.tagName==='A')links.classList.remove('open');});
+
+// project filters
+var btns=document.querySelectorAll('.fbtn'),cards=document.querySelectorAll('.pcard');
+btns.forEach(function(b){b.addEventListener('click',function(){
+  btns.forEach(function(x){x.classList.remove('on');});b.classList.add('on');
+  var f=b.dataset.f;
+  cards.forEach(function(c){c.classList.toggle('hide',!(f==='all'||c.dataset.c===f));});
+});});
+
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
 </body>
 </html>
