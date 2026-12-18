@@ -271,7 +271,17 @@ footer{padding:56px 0 26px}
 .soc svg{width:21px;height:21px}
 .f-res{font-size:.95rem}
 .f-bot{font-size:.85rem;margin-top:38px}
-
+/* ===== TEXT FIX (does not touch headings or dates) ===== */
+:root{
+  --serif:'Fraunces',Georgia,serif;
+  --sans:'DM Sans',system-ui,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,monospace;
+}
+body{color:#1A2438}
+.hero,.alt{color:#F1F3F7}
+.tl-card,.acard,.skcard,.arc,.quote{color:#1A2438}
+.pcard,.ccard{color:#F1F3F7}
+.pcard h3,.ccard h3{color:#fff}
 /* RESPONSIVE */
 @media(max-width:1020px){
   .hero-grid,.about-grid{grid-template-columns:1fr}
