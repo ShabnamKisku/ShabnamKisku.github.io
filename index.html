@@ -182,6 +182,79 @@ footer{background:var(--navy);color:#D5DEEA;padding:80px 0 34px}
 .links{gap:28px}
 .links a.l{font-size:1rem}
 
+/* SKILLS (tabbed) */
+.sktabs{display:flex;flex-wrap:wrap;gap:12px;margin:-8px 0 36px}
+.stab{font:600 1rem var(--sans);padding:12px 26px;border-radius:99px;border:1.5px solid var(--line);background:#fff;color:var(--muted);cursor:pointer;transition:all .15s}
+.stab:hover{border-color:var(--navy);color:var(--navy)}
+.stab.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.skpanel{display:none;grid-template-columns:repeat(4,1fr);gap:22px}
+.skpanel.on{display:grid}
+.skcard{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px 26px 28px;transition:border-color .2s,box-shadow .2s}
+.skcard:hover{border-color:var(--gold);box-shadow:0 16px 36px -26px rgba(15,32,56,.35)}
+.badge{display:grid;place-items:center;width:54px;height:46px;border-radius:12px;background:var(--cream);color:var(--gold);font-family:var(--sans);font-weight:700;font-size:1rem;letter-spacing:.03em}
+.skcard h4{font-family:var(--serif);font-weight:700;font-size:1.2rem;color:var(--navy);line-height:1.3;margin:18px 0 20px;min-height:3.1rem}
+.bar{height:8px;border-radius:99px;background:#ECEFF4;overflow:hidden}
+.bar i{display:block;height:100%;width:var(--lvl);border-radius:99px;background:linear-gradient(90deg,var(--gold),#F2B544);animation:grow .9s ease-out}
+@keyframes grow{from{width:0}}
+@media(max-width:1020px){.skpanel{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.skpanel{grid-template-columns:1fr}.skcard h4{min-height:0}}
+
+
+/* ===== SIZE TUNING: edit these numbers to make things bigger or smaller ===== */
+body{font-size:15px}
+.wrap{max-width:1080px;padding:0 24px}
+.pad{padding:56px 0}
+.nav{height:60px}
+.logo{font-size:1.2rem}
+.links{gap:22px}
+.links a.l{font-size:.92rem}
+.btn-res{padding:6px 16px;font-size:.9rem}
+.eyebrow{font-size:.7rem}
+h2.title{font-size:clamp(1.3rem,2.4vw,1.65rem);margin:10px 0 28px}
+.hero{padding:44px 0 56px}
+.chip{font-size:.66rem;padding:8px 14px}
+h1.name{font-size:clamp(1.6rem,3vw,2.1rem)}
+.sub{font-size:clamp(.95rem,1.4vw,1.1rem);margin:16px 0 18px}
+.lead{font-size:.98rem;line-height:1.75}
+.btn{padding:10px 20px;font-size:.92rem}
+.arc{padding:24px 26px;border-radius:20px}
+.arc-top em{font-size:.95rem}
+.ico{width:48px;height:48px}
+.ico svg{width:22px;height:22px}
+.step b{font-size:.85rem}
+.step small{font-size:.62rem}
+.quote{font-size:.92rem;padding:16px 20px}
+.about p{font-size:.98rem;line-height:1.8;margin-bottom:16px}
+.about-grid{gap:48px}
+.fbtn,.stab{font-size:.9rem;padding:9px 20px}
+.panel{height:180px}
+.pbody{padding:22px 24px 24px}
+.pcard h3{font-size:1.15rem}
+.pcard p{font-size:.92rem}
+.tags span{font-size:.66rem}
+.pbtn{padding:9px 16px;font-size:.88rem}
+.tl-card{padding:26px 30px}
+.tl-card .org{font-size:.72rem}
+.tl-head h3{font-size:1.2rem}
+.date{font-size:.72rem;padding:5px 14px}
+.tl-card li{font-size:.95rem;line-height:1.65}
+.sub-title{font-size:1.2rem;margin:44px 0 20px}
+.skcard{padding:20px 20px 22px}
+.skcard h4{font-size:1rem;min-height:2.6rem}
+.badge{width:46px;height:40px;font-size:.9rem}
+.ccard h3{font-size:1.05rem}
+.ccard p,.verify{font-size:.88rem}
+.acard{padding:26px 28px}
+.acard h3{font-size:1.2rem}
+.aorg{font-size:.7rem}
+footer{padding:56px 0 26px}
+.f-name{font-size:1.6rem}
+.f-tag,.f-contact li{font-size:.95rem}
+.soc a{width:50px;height:50px}
+.soc svg{width:21px;height:21px}
+.f-res{font-size:.95rem}
+.f-bot{font-size:.85rem;margin-top:38px}
+
 /* RESPONSIVE */
 @media(max-width:1020px){
   .hero-grid,.about-grid{grid-template-columns:1fr}
@@ -191,7 +264,7 @@ footer{background:var(--navy);color:#D5DEEA;padding:80px 0 34px}
 }
 @media(max-width:1120px){
   .burger{display:block}
-  .links{position:absolute;top:72px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:0;padding:8px 28px 22px;display:none}
+  .links{position:absolute;top:60px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:0;padding:8px 28px 22px;display:none}
   .links.open{display:flex}
   .links a.l{padding:12px 0;width:100%}
   .links .btn-res{margin-top:10px}
@@ -454,35 +527,35 @@ footer{background:var(--navy);color:#D5DEEA;padding:80px 0 34px}
   <div class="wrap">
     <span class="eyebrow">Skills</span>
     <h2 class="title">What I Work With</h2>
-    <div class="sgrid">
-      <div class="scard g">
-        <h4>Domain Expertise</h4>
-        <ul>
-          <li>Credit Risk Modelling</li>
-          <li>Business Analytics</li>
-          <li>Customer Retention &amp; Churn</li>
-          <li>Sales &amp; KPI Reporting</li>
-          <li>Market &amp; Competitor Research</li>
-        </ul>
+    <div class="sktabs" role="tablist" aria-label="Skill categories">
+      <button class="stab on" data-t="sk-tech">Technical Skills</button>
+      <button class="stab" data-t="sk-tools">Tools</button>
+      <button class="stab" data-t="sk-soft">Soft Skills</button>
+    </div>
+    <div class="skwrap">
+      <div class="skpanel on" id="sk-tech">
+        <div class="skcard"><span class="badge">CR</span><h4>Credit Risk Modelling</h4><div class="bar"><i style="--lvl:70%"></i></div></div>
+        <div class="skcard"><span class="badge">RA</span><h4>Regression Analysis</h4><div class="bar"><i style="--lvl:75%"></i></div></div>
+        <div class="skcard"><span class="badge">ED</span><h4>Exploratory Data Analysis</h4><div class="bar"><i style="--lvl:80%"></i></div></div>
+        <div class="skcard"><span class="badge">DC</span><h4>Data Cleaning &amp; Validation</h4><div class="bar"><i style="--lvl:85%"></i></div></div>
+        <div class="skcard"><span class="badge">DV</span><h4>Data Visualisation</h4><div class="bar"><i style="--lvl:80%"></i></div></div>
+        <div class="skcard"><span class="badge">KP</span><h4>KPI Reporting</h4><div class="bar"><i style="--lvl:80%"></i></div></div>
       </div>
-      <div class="scard">
-        <h4>Analytical Methods</h4>
-        <ul>
-          <li>Data Cleaning &amp; Validation</li>
-          <li>Exploratory Data Analysis (EDA)</li>
-          <li>Correlation &amp; Regression Analysis</li>
-          <li>Logistic Regression Scorecards</li>
-          <li>Data Visualisation &amp; KPI Reporting</li>
-        </ul>
+      <div class="skpanel" id="sk-tools">
+        <div class="skcard"><span class="badge">SQL</span><h4>SQL</h4><div class="bar"><i style="--lvl:75%"></i></div></div>
+        <div class="skcard"><span class="badge">XL</span><h4>Excel</h4><div class="bar"><i style="--lvl:85%"></i></div></div>
+        <div class="skcard"><span class="badge">BI</span><h4>Power BI</h4><div class="bar"><i style="--lvl:70%"></i></div></div>
+        <div class="skcard"><span class="badge">PY</span><h4>Python</h4><div class="bar"><i style="--lvl:70%"></i></div></div>
+        <div class="skcard"><span class="badge">PQ</span><h4>Power Query</h4><div class="bar"><i style="--lvl:70%"></i></div></div>
+        <div class="skcard"><span class="badge">SP</span><h4>SPSS</h4><div class="bar"><i style="--lvl:55%"></i></div></div>
       </div>
-      <div class="scard">
-        <h4>Tools</h4>
-        <ul>
-          <li>Python (Pandas, NumPy, Matplotlib, Seaborn)</li>
-          <li>SQL &amp; Excel</li>
-          <li>Power BI &amp; Power Query</li>
-          <li>SPSS</li>
-        </ul>
+      <div class="skpanel" id="sk-soft">
+        <div class="skcard"><span class="badge">CM</span><h4>Communication</h4><div class="bar"><i style="--lvl:85%"></i></div></div>
+        <div class="skcard"><span class="badge">SM</span><h4>Stakeholder Management</h4><div class="bar"><i style="--lvl:75%"></i></div></div>
+        <div class="skcard"><span class="badge">EC</span><h4>Event Coordination</h4><div class="bar"><i style="--lvl:80%"></i></div></div>
+        <div class="skcard"><span class="badge">CS</span><h4>Customer Service</h4><div class="bar"><i style="--lvl:90%"></i></div></div>
+        <div class="skcard"><span class="badge">RS</span><h4>Market Research</h4><div class="bar"><i style="--lvl:75%"></i></div></div>
+        <div class="skcard"><span class="badge">LG</span><h4>Lead Generation</h4><div class="bar"><i style="--lvl:75%"></i></div></div>
       </div>
     </div>
   </div>
@@ -610,6 +683,13 @@ btns.forEach(function(b){b.addEventListener('click',function(){
   btns.forEach(function(x){x.classList.remove('on');});b.classList.add('on');
   var f=b.dataset.f;
   cards.forEach(function(c){c.classList.toggle('hide',!(f==='all'||c.dataset.c===f));});
+});});
+
+// skills tabs
+var stabs=document.querySelectorAll('.stab'),spanels=document.querySelectorAll('.skpanel');
+stabs.forEach(function(t){t.addEventListener('click',function(){
+  stabs.forEach(function(x){x.classList.remove('on');});t.classList.add('on');
+  spanels.forEach(function(pn){pn.classList.toggle('on',pn.id===t.dataset.t);});
 });});
 
 document.getElementById('yr').textContent=new Date().getFullYear();
