@@ -285,9 +285,18 @@ body{color:#1A2438}
  /* white text on red boxes */
 .date,.feat,.badge{color:#fff;font-weight:600}
 /* white headings on blue sections */
-.alt h2.title,.alt .sub-title,.alt .eyebrow{color:#fff} 
- /* bigger section labels */
+.alt h2.title,.alt .sub-title{color:#fff}
+.alt .eyebrow{color:#E2725B}
+/* bigger section labels */
 section .wrap>.eyebrow{font-size:1rem;font-weight:600;letter-spacing:.2em} 
+/* achievements: date box on the right */
+.acard{position:relative}
+.acard .date{position:absolute;top:28px;right:28px;margin:0}
+@media(max-width:700px){.acard .date{position:static;display:inline-block;margin-bottom:16px}}
+/* Times New Roman for terracotta labels */
+.eyebrow,.tl-card .org,.aorg{font-family:"Times New Roman",Times,serif;font-weight:700}
+section .wrap>.eyebrow{font-size:1.2rem;letter-spacing:.18em}
+.tl-card .org,.aorg{font-size:.95rem;letter-spacing:.1em}
 /* RESPONSIVE */
 @media(max-width:1020px){
   .hero-grid,.about-grid{grid-template-columns:1fr}
