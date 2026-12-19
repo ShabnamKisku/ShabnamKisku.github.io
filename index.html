@@ -302,6 +302,19 @@ section .wrap>.eyebrow{font-size:1.2rem;letter-spacing:.14em}
 .about p,.lead{font-size:1.1rem;line-height:1.8}
 .tl-card li,.acard li{font-size:1.08rem;line-height:1.65}
 .pcard p,.ccard p{font-size:1.02rem}
+/* skills tabs: clear text on the dark section */
+.alt .stab:not(.on){background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.alt .stab:not(.on):hover{background:rgba(255,255,255,.14);border-color:#fff;color:#fff}
+
+/* project filters: clear text on the light section */
+.fbtn:not(.on){color:#2E4A7D;border-color:#2E4A7D;font-weight:600}
+.fbtn:not(.on):hover{background:#2E4A7D;color:#fff}
+
+/* shining Verify Certificate link and arrow */
+.verify{font-weight:700;font-size:.95rem;background:linear-gradient(90deg,#F2B544 0%,#FFF3C4 45%,#F2B544 90%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shine 2.4s linear infinite}
+.verify:hover{text-decoration:none}
+@keyframes shine{from{background-position:200% 0}to{background-position:-200% 0}}
+@media(prefers-reduced-motion:reduce){.verify{animation:none}}
 /* RESPONSIVE */
 @media(max-width:1020px){
   .hero-grid,.about-grid{grid-template-columns:1fr}
